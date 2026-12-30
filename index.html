@@ -3,14 +3,93 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Platinum Limousine | Premium Travel Services</title>
-    <meta name="description" content="Premium luxury transportation between Cairo, Alexandria, and Airports. Best prices, latest model cars, professional drivers.">
+
+    <!-- ===== SEO ===== -->
+    <title>Platinum Limousine | Limo & Airport Transfer in Cairo & Alexandria</title>
+    <meta name="description" content="Premium limousine and airport transfer between Cairo, Alexandria, Cairo International Airport and Borg El Arab Airport. Late-model cars, professional chauffeurs, 24/7. Book instantly on WhatsApp.">
+    <meta name="keywords" content="limousine Cairo, limo Alexandria, airport transfer Cairo, Cairo International Airport transfer, Borg El Arab airport transfer, private car Egypt, ليموزين القاهرة, ليموزين الإسكندرية, نقل مطار القاهرة, نقل مطار برج العرب, خدمة ليموزين">
+    <meta name="author" content="Platinum Limousine">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="https://platinum-limousine.vercel.app/">
+    <meta name="theme-color" content="#0a0a0a">
+
+    <!-- ===== Open Graph ===== -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Platinum Limousine">
+    <meta property="og:title" content="Platinum Limousine | Limo & Airport Transfer in Cairo & Alexandria">
+    <meta property="og:description" content="Premium limousine and airport transfer between Cairo, Alexandria and both airports. Late-model cars, professional chauffeurs, 24/7 service.">
+    <meta property="og:url" content="https://platinum-limousine.vercel.app/">
+    <meta property="og:image" content="https://platinum-limousine.vercel.app/assets/images/logo.jpg">
+    <meta property="og:image:alt" content="Platinum Limousine Logo">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="ar_EG">
+
+    <!-- ===== Twitter Card ===== -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Platinum Limousine | Limo & Airport Transfer in Cairo & Alexandria">
+    <meta name="twitter:description" content="Premium limousine and airport transfer between Cairo, Alexandria and both airports. Late-model cars, professional chauffeurs, 24/7 service.">
+    <meta name="twitter:image" content="https://platinum-limousine.vercel.app/assets/images/logo.jpg">
+
+    <!-- ===== Icons ===== -->
+    <link rel="icon" href="assets/images/logo.jpg" type="image/jpeg">
+    <link rel="apple-touch-icon" href="assets/images/logo.jpg">
+
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://unpkg.com">
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+    <!-- ===== Structured Data (LocalBusiness) ===== -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "@id": "https://platinum-limousine.vercel.app/#business",
+        "name": "Platinum Limousine",
+        "alternateName": "بلاتينيوم ليموزين",
+        "description": "Premium limousine and airport transfer service between Cairo, Alexandria, Cairo International Airport and Borg El Arab Airport.",
+        "url": "https://platinum-limousine.vercel.app/",
+        "image": "https://platinum-limousine.vercel.app/assets/images/logo.jpg",
+        "telephone": "+201270501109",
+        "email": "platinumlimousine6@gmail.com",
+        "priceRange": "EGP",
+        "currenciesAccepted": "EGP",
+        "paymentAccepted": "Cash, InstaPay",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "456 Rushdy, Abou Qir St, in front of London Boutique",
+            "addressLocality": "Alexandria",
+            "addressRegion": "Alexandria",
+            "addressCountry": "EG"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 31.2587,
+            "longitude": 29.9726
+        },
+        "areaServed": [
+            { "@type": "City", "name": "Cairo" },
+            { "@type": "City", "name": "Alexandria" },
+            { "@type": "Airport", "name": "Cairo International Airport" },
+            { "@type": "Airport", "name": "Borg El Arab International Airport" }
+        ],
+        "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+            "opens": "00:00",
+            "closes": "23:59"
+        },
+        "sameAs": [
+            "https://www.facebook.com/PlatinumLimoussine",
+            "https://www.instagram.com/platinum_limousine/",
+            "https://www.tiktok.com/@platinum_limousine",
+            "https://www.youtube.com/@PlatinumLimousine"
+        ]
+    }
+    </script>
 </head>
 <body>
 
@@ -199,7 +278,7 @@
                     <!-- Car Card 1: Mitsubishi Xpander -->
                     <div class="fleet-card">
                         <div class="fleet-media-container">
-                            <img src="assets/images/xpander_exterior.png" alt="Mitsubishi Xpander Exterior" class="fleet-img active" id="xpander-img">
+                            <img src="assets/images/xpander_exterior.png" alt="Mitsubishi Xpander Exterior" loading="lazy" decoding="async" class="fleet-img active" id="xpander-img">
                             <!-- View Toggle Switch -->
                             <div class="view-switch-wrapper">
                                 <button class="view-toggle-btn active" onclick="toggleVehicleView('xpander', 'exterior', this)" data-key="view-ext">Exterior</button>
@@ -240,7 +319,7 @@
                     <!-- Car Card 2: Toyota Hiace -->
                     <div class="fleet-card">
                         <div class="fleet-media-container">
-                            <img src="assets/images/hiace_exterior.png" alt="Toyota Hiace Exterior" class="fleet-img active" id="hiace-img">
+                            <img src="assets/images/hiace_exterior.png" alt="Toyota Hiace Exterior" loading="lazy" decoding="async" class="fleet-img active" id="hiace-img">
                             <div class="view-switch-wrapper">
                                 <button class="view-toggle-btn active" onclick="toggleVehicleView('hiace', 'exterior', this)" data-key="view-ext">Exterior</button>
                                 <button class="view-toggle-btn" onclick="toggleVehicleView('hiace', 'interior', this)" data-key="view-int">Interior</button>
@@ -280,7 +359,7 @@
                     <!-- Car Card 3: Toyota Corolla -->
                     <div class="fleet-card">
                         <div class="fleet-media-container">
-                            <img src="assets/images/corolla_exterior.png" alt="Toyota Corolla Exterior" class="fleet-img active" id="corolla-img">
+                            <img src="assets/images/corolla_exterior.png" alt="Toyota Corolla Exterior" loading="lazy" decoding="async" class="fleet-img active" id="corolla-img">
                             <div class="view-switch-wrapper">
                                 <button class="view-toggle-btn active" onclick="toggleVehicleView('corolla', 'exterior', this)" data-key="view-ext">Exterior</button>
                                 <button class="view-toggle-btn" onclick="toggleVehicleView('corolla', 'interior', this)" data-key="view-int">Interior</button>
@@ -320,7 +399,7 @@
                     <!-- Car Card 4: Fiat Tipo -->
                     <div class="fleet-card">
                         <div class="fleet-media-container">
-                            <img src="assets/images/tipo_exterior.png" alt="Fiat Tipo Exterior" class="fleet-img active" id="tipo-img">
+                            <img src="assets/images/tipo_exterior.png" alt="Fiat Tipo Exterior" loading="lazy" decoding="async" class="fleet-img active" id="tipo-img">
                             <div class="view-switch-wrapper">
                                 <button class="view-toggle-btn active" onclick="toggleVehicleView('tipo', 'exterior', this)" data-key="view-ext">Exterior</button>
                                 <button class="view-toggle-btn" onclick="toggleVehicleView('tipo', 'interior', this)" data-key="view-int">Interior</button>
@@ -360,7 +439,7 @@
                     <!-- Car Card 5: Hyundai Elantra -->
                     <div class="fleet-card">
                         <div class="fleet-media-container">
-                            <img src="assets/images/elantra_exterior.png" alt="Hyundai Elantra Exterior" class="fleet-img active" id="elantra-img">
+                            <img src="assets/images/elantra_exterior.png" alt="Hyundai Elantra Exterior" loading="lazy" decoding="async" class="fleet-img active" id="elantra-img">
                             <div class="view-switch-wrapper">
                                 <button class="view-toggle-btn active" onclick="toggleVehicleView('elantra', 'exterior', this)" data-key="view-ext">Exterior</button>
                                 <button class="view-toggle-btn" onclick="toggleVehicleView('elantra', 'interior', this)" data-key="view-int">Interior</button>
@@ -400,7 +479,7 @@
                     <!-- Car Card 6: Toyota Coaster -->
                     <div class="fleet-card">
                         <div class="fleet-media-container">
-                            <img src="assets/images/coaster_exterior.png" alt="Toyota Coaster Exterior" class="fleet-img active" id="coaster-img">
+                            <img src="assets/images/coaster_exterior.png" alt="Toyota Coaster Exterior" loading="lazy" decoding="async" class="fleet-img active" id="coaster-img">
                             <div class="view-switch-wrapper">
                                 <button class="view-toggle-btn active" onclick="toggleVehicleView('coaster', 'exterior', this)" data-key="view-ext">Exterior</button>
                                 <button class="view-toggle-btn" onclick="toggleVehicleView('coaster', 'interior', this)" data-key="view-int">Interior</button>
@@ -440,7 +519,7 @@
                     <!-- Car Card 7: Kia Cerato -->
                     <div class="fleet-card">
                         <div class="fleet-media-container">
-                            <img src="assets/images/cerato_exterior.png" alt="Kia Cerato Exterior" class="fleet-img active" id="cerato-img">
+                            <img src="assets/images/cerato_exterior.png" alt="Kia Cerato Exterior" loading="lazy" decoding="async" class="fleet-img active" id="cerato-img">
                             <div class="view-switch-wrapper">
                                 <button class="view-toggle-btn active" onclick="toggleVehicleView('cerato', 'exterior', this)" data-key="view-ext">Exterior</button>
                                 <button class="view-toggle-btn" onclick="toggleVehicleView('cerato', 'interior', this)" data-key="view-int">Interior</button>
@@ -480,7 +559,7 @@
                     <!-- Car Card 8: Kia Sportage -->
                     <div class="fleet-card">
                         <div class="fleet-media-container">
-                            <img src="assets/images/sportage_exterior.png" alt="Kia Sportage Exterior" class="fleet-img active" id="sportage-img">
+                            <img src="assets/images/sportage_exterior.png" alt="Kia Sportage Exterior" loading="lazy" decoding="async" class="fleet-img active" id="sportage-img">
                             <div class="view-switch-wrapper">
                                 <button class="view-toggle-btn active" onclick="toggleVehicleView('sportage', 'exterior', this)" data-key="view-ext">Exterior</button>
                                 <button class="view-toggle-btn" onclick="toggleVehicleView('sportage', 'interior', this)" data-key="view-int">Interior</button>
@@ -520,7 +599,7 @@
                     <!-- Car Card 9: Jetour X70 -->
                     <div class="fleet-card">
                         <div class="fleet-media-container">
-                            <img src="assets/images/jetour_exterior.png" alt="Jetour X70 Exterior" class="fleet-img active" id="jetour-img">
+                            <img src="assets/images/jetour_exterior.png" alt="Jetour X70 Exterior" loading="lazy" decoding="async" class="fleet-img active" id="jetour-img">
                             <div class="view-switch-wrapper">
                                 <button class="view-toggle-btn active" onclick="toggleVehicleView('jetour', 'exterior', this)" data-key="view-ext">Exterior</button>
                                 <button class="view-toggle-btn" onclick="toggleVehicleView('jetour', 'interior', this)" data-key="view-int">Interior</button>
