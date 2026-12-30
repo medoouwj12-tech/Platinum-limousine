@@ -9,7 +9,6 @@ const translations = {
         langText: "العربية",
         // Navigation
         "nav-home": "Home",
-        "nav-offers": "Special Offers",
         "nav-fleet": "Our Fleet",
         "nav-features": "Why Us",
         "nav-book": "Book Now",
@@ -18,31 +17,6 @@ const translations = {
         "hero-title": "Elevate Your Journey",
         "hero-subtitle": "Premium executive travel between Cairo, Alexandria, and Airports with utmost comfort and punctuality.",
         "hero-btn-book": "Book A Ride",
-        "hero-btn-offers": "Explore Offers",
-        // Special Offers
-        "offers-subtitle": "Exclusive Deals",
-        "offers-title": "Signature Special Offers",
-        "offer-tag": "SPECIAL OFFER",
-        "offer-name": "عرض الرحلة بـ 1100 جنيه",
-        "offer-how-title": "للاستفادة من العرض، النظام كالتالي:",
-        "offer-trip1": "🚘 الرحلة الأولى (بالسعر العادي)",
-        "offer-trip2": "الرحلة الثانية",
-        "offer-sedan": "سيدان",
-        "offer-xpander": "إكسباندر",
-        "offer-flat": "(سعر موحد)",
-        "offer-terms-title": "📋 شروط العرض:",
-        "offer-term1": "العرض ساري حتى نهاية شهر يوليو",
-        "offer-term2": "يسري على رحلات الإسكندرية ⇄ القاهرة أو الإسكندرية ⇄ مطار القاهرة في الاتجاهين",
-        "offer-term3": "العرض متاح على سيارات السيدان والإكسباندر فقط",
-        "offer-term4": "يمكن لكل عميل الاستفادة من العرض أكثر من مرة",
-        "offer-term5": "الدفع كاش أو إنستا باي بعد انتهاء الرحلة",
-        "offer-booking-title": "📞 للحجز أو الاستفسار، أرسل لنا:",
-        "offer-b1": "مكان التحرك",
-        "offer-b2": "الوجهة",
-        "offer-b3": "تاريخ الرحلة",
-        "offer-b4": "موعد التحرك",
-        "offer-b5": "عدد الركاب والحقائب",
-        "offer-btn": "احجز العرض الآن",
         // Fleet
         "fleet-subtitle": "Premium Fleet",
         "fleet-title": "Choose Your Luxury Class",
@@ -121,7 +95,6 @@ const translations = {
         "book-call-us": "Call or Text Us",
         "book-email": "Email Inquiries",
         "form-triptype": "Trip Category",
-        "opt-offer": "Cairo-Alexandria 1100 EGP Special Offer",
         "opt-airport": "Airport Transfer (Cairo/Borg El Arab)",
         "opt-custom": "Custom Private Ride",
         "form-pickup": "Pickup City / Area",
@@ -177,7 +150,6 @@ const translations = {
         langText: "English",
         // Navigation
         "nav-home": "الرئيسية",
-        "nav-offers": "العروض الخاصة",
         "nav-fleet": "أسطولنا",
         "nav-features": "لماذا نحن",
         "nav-book": "احجز الآن",
@@ -186,31 +158,6 @@ const translations = {
         "hero-title": "ارتقِ برحلتك الفاخرة",
         "hero-subtitle": "خدمات سفر وليموزين راقية لرجال الأعمال والعائلات بين القاهرة والإسكندرية والمطارات بأعلى درجات الأمان والالتزام.",
         "hero-btn-book": "احجز رحلتك",
-        "hero-btn-offers": "استكشف العروض",
-        // Special Offers
-        "offers-subtitle": "عروض حصرية",
-        "offers-title": "العروض الخاصة المميزة",
-        "offer-tag": "عرض مميز",
-        "offer-name": "عرض الرحلة بـ 1100 جنيه",
-        "offer-how-title": "للاستفادة من العرض، النظام كالتالي:",
-        "offer-trip1": "🚘 الرحلة الأولى (بالسعر العادي)",
-        "offer-trip2": "الرحلة الثانية",
-        "offer-sedan": "سيدان",
-        "offer-xpander": "إكسباندر",
-        "offer-flat": "(سعر موحد)",
-        "offer-terms-title": "📋 شروط العرض:",
-        "offer-term1": "العرض ساري حتى نهاية شهر يوليو",
-        "offer-term2": "يسري على رحلات الإسكندرية ⇄ القاهرة أو الإسكندرية ⇄ مطار القاهرة في الاتجاهين",
-        "offer-term3": "العرض متاح على سيارات السيدان والإكسباندر فقط",
-        "offer-term4": "يمكن لكل عميل الاستفادة من العرض أكثر من مرة",
-        "offer-term5": "الدفع كاش أو إنستا باي بعد انتهاء الرحلة",
-        "offer-booking-title": "📞 للحجز أو الاستفسار، أرسل لنا:",
-        "offer-b1": "مكان التحرك",
-        "offer-b2": "الوجهة",
-        "offer-b3": "تاريخ الرحلة",
-        "offer-b4": "موعد التحرك",
-        "offer-b5": "عدد الركاب والحقائب",
-        "offer-btn": "احجز العرض الآن",
         // Fleet
         "fleet-subtitle": "أسطولنا الفاخر",
         "fleet-title": "اختر فئة سيارتك المفضلة",
@@ -289,7 +236,6 @@ const translations = {
         "book-call-us": "اتصل بنا أو راسلنا",
         "book-email": "البريد الإلكتروني للاستفسارات",
         "form-triptype": "فئة الرحلة المطلوبة",
-        "opt-offer": "عرض الـ 1100 جنيه المميز (القاهرة-الإسكندرية)",
         "opt-airport": "توصيل للمطارات (مطار القاهرة / برج العرب)",
         "opt-custom": "رحلة خاصة مخصصة",
         "form-pickup": "مدينة أو منطقة الركوب",
@@ -423,9 +369,9 @@ document.addEventListener("DOMContentLoaded", () => {
     // IntersectionObserver scroll animation fades - كل حاجة تظهر من تحت
     const animatedElements = document.querySelectorAll(
         ".hero-badge, .hero-title, .hero-subtitle, .hero-actions-row, " +
-        ".section-header, .offer-card-featured, .fleet-card, " +
+        ".section-header, .fleet-card, " +
         ".feature-card, .booking-grid, .video-frame-outer, .video-stats-row, " +
-        ".booking-form-panel, .booking-details, .offer-pricing-box, .offer-info, " +
+        ".booking-form-panel, .booking-details, " +
         ".footer-grid > div, .map-container"
     );
     
@@ -526,34 +472,6 @@ function toggleVehicleView(carId, viewType, btnElement) {
 }
 
 // 5. Booking Actions & Auto-fillers
-function selectSpecialOffer() {
-    const tripTypeSelect = document.getElementById("tripType");
-    const fleetSelect = document.getElementById("fleetSelect");
-    const pickupInput = document.getElementById("pickup");
-    const dropoffInput = document.getElementById("dropoff");
-
-    if (tripTypeSelect) {
-        tripTypeSelect.value = "offer";
-        adjustTripFields();
-    }
-    
-    if (fleetSelect) {
-        fleetSelect.value = "sedan"; // Default starting point for special offer
-    }
-
-    // Prefill locations for offer demo
-    if (pickupInput && dropoffInput) {
-        pickupInput.value = currentLanguage === 'en' ? "Alexandria" : "الإسكندرية";
-        dropoffInput.value = currentLanguage === 'en' ? "Cairo Airport" : "مطار القاهرة";
-    }
-
-    // Scroll smoothly to form
-    const bookingSection = document.getElementById("booking");
-    if (bookingSection) {
-        bookingSection.scrollIntoView({ behavior: "smooth" });
-    }
-}
-
 function selectFleetCar(carType) {
     const tripTypeSelect = document.getElementById("tripType");
     const fleetSelect = document.getElementById("fleetSelect");
@@ -582,33 +500,15 @@ let fullFleetOptionsHTML = null;
 function adjustTripFields() {
     const tripType = document.getElementById("tripType").value;
     const fleetSelect = document.getElementById("fleetSelect");
-    const pickupInput = document.getElementById("pickup");
-    const dropoffInput = document.getElementById("dropoff");
 
     // Save full options on first run
     if (!fullFleetOptionsHTML && fleetSelect) {
         fullFleetOptionsHTML = fleetSelect.innerHTML;
     }
 
-    if (tripType === "offer") {
-        // Only show Sedan and Xpander for the special offer
-        if (fleetSelect) {
-            const offerValues = ["sedan", "xpander"];
-            const currentVal = fleetSelect.value;
-            // Filter to only offer vehicles
-            const options = Array.from(fleetSelect.options).filter(opt => offerValues.includes(opt.value));
-            fleetSelect.innerHTML = '';
-            options.forEach(opt => fleetSelect.appendChild(opt));
-            fleetSelect.value = "sedan";
-        }
-        
-        if (pickupInput) pickupInput.value = currentLanguage === 'en' ? "Alexandria" : "الإسكندرية";
-        if (dropoffInput) dropoffInput.value = currentLanguage === 'en' ? "Cairo" : "القاهرة";
-    } else {
-        // Restore all vehicle options
-        if (fleetSelect && fullFleetOptionsHTML) {
-            fleetSelect.innerHTML = fullFleetOptionsHTML;
-        }
+    // Restore all vehicle options
+    if (fleetSelect && fullFleetOptionsHTML && fleetSelect.innerHTML !== fullFleetOptionsHTML) {
+        fleetSelect.innerHTML = fullFleetOptionsHTML;
     }
 }
 
@@ -644,9 +544,7 @@ function handleBookingSubmit(event) {
 
     // Get Trip category label
     let categoryLabel = "";
-    if (tripType === "offer") {
-        categoryLabel = currentLanguage === 'en' ? "Cairo-Alexandria 1100 EGP Special Offer" : "عرض الـ 1100 جنيه (القاهرة-الإسكندرية)";
-    } else if (tripType === "airport") {
+    if (tripType === "airport") {
         categoryLabel = currentLanguage === 'en' ? "Airport Transfer" : "توصيل للمطار";
     } else {
         categoryLabel = currentLanguage === 'en' ? "Custom Private Ride" : "رحلة خاصة مخصصة";
@@ -672,9 +570,6 @@ function handleBookingSubmit(event) {
             message += `📝 *Special Notes:* ${notes}\n`;
         }
         
-        if (tripType === "offer") {
-            message += `\n💵 *Rate:* Fixed 1100 EGP (excluding tolls if applicable)`;
-        }
         message += `\n---------------------------------------------\n` +
                    `⚡ _Sent from Platinum Limousine Web Booking System_`;
     } else {
@@ -695,9 +590,6 @@ function handleBookingSubmit(event) {
             message += `📝 *ملاحظات خاصة:* ${notes}\n`;
         }
         
-        if (tripType === "offer") {
-            message += `\n💵 *السعر المقدر:* عرض الـ 1100 جنيه الثابت`;
-        }
         message += `\n---------------------------------------------\n` +
                    `⚡ _أُرسلت عبر منصة حجز بلاتينيوم ليموزين الإلكترونية_`;
     }
@@ -868,11 +760,6 @@ function initScrollReveal() {
         }
     });
 
-    // Special Offers card
-    document.querySelectorAll('.offer-card, .offer-card-featured').forEach(el => {
-        if (!el.classList.contains('reveal-scale')) el.classList.add('reveal-scale');
-    });
-
     // Fleet cards — staggered
     document.querySelectorAll('.fleet-card').forEach((el, i) => {
         el.classList.add('reveal', `reveal-delay-${Math.min(i + 1, 6)}`);
@@ -922,32 +809,6 @@ function initScrollReveal() {
     // --- 3. Observe all reveal elements ---
     const allRevealEls = document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-scale');
     allRevealEls.forEach(el => revealObserver.observe(el));
-}
-
-// 6. Offer Image Lightbox Modal Actions
-function openOfferImageModal() {
-    const modal = document.getElementById("offerImageModal");
-    const modalImg = document.getElementById("modalOfferImg");
-    const srcImg = document.querySelector(".offer-img");
-    if (modal && modalImg && srcImg) {
-        modalImg.src = srcImg.src;
-        modal.style.display = "block";
-        setTimeout(() => {
-            modal.classList.add("show");
-        }, 10);
-        document.body.style.overflow = "hidden"; // Prevent scrolling behind modal
-    }
-}
-
-function closeOfferImageModal() {
-    const modal = document.getElementById("offerImageModal");
-    if (modal) {
-        modal.classList.remove("show");
-        setTimeout(() => {
-            modal.style.display = "none";
-        }, 300);
-        document.body.style.overflow = "auto"; // Restore scrolling
-    }
 }
 
 // Run after DOM is ready
